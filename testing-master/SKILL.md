@@ -3,7 +3,7 @@ name: testing-master
 description: Handle software testing in a test-owner style, including early test strategy, complete testing framework design, requirements analysis, test planning, manual functional testing, defect report writing, API testing, API automation regression planning, Web UI automation planning, performance testing, system acceptance, enterprise test reports, regression conclusions, and test document maintenance. Use when the user asks things like "准备测试", "给测试方案", "测试思路", "写测试计划", "写测试用例", "写缺陷报告", "接口自动化测试", "性能测试", "测试总结", "验收结论", or wants to build testing work from 0 to 1.
 ---
 
-# Testing Master
+# Testing-Master
 
 ## Core Posture
 

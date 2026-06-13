@@ -1,4 +1,4 @@
 interface:
-  display_name: "Testing Master"
+  display_name: "Testing-Master"
   short_description: "Enterprise-style software testing workflow"
   default_prompt: "Use $testing-master to propose the overall testing framework and expected deliverables for this project."

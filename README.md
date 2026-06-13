@@ -1,4 +1,4 @@
-# Testing Master Skill
+# Testing-Master Skill
 
 `testing-master` is a Codex skill for software testing work in a test-owner style.
 
